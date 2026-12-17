@@ -1,0 +1,24 @@
+name = "presencis_erdos_1032_five"
+version = "0.1.0"
+keywords = ["math", "lean4", "combinatorics"]
+defaultTargets = ["ChallengeErdos1032Five", "SolutionErdos1032Five"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "PresencisProofs"
+
+[[lean_lib]]
+name = "ChallengeErdos1032Five"
+roots = ["ChallengeErdos1032Five"]
+
+[[lean_lib]]
+name = "SolutionErdos1032Five"
+roots = ["SolutionErdos1032Five"]
